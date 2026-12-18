@@ -3,10 +3,10 @@ import tags from '../test-data/tags.json';
 
 test('Create article', async ({page, request}) => {
     await page.goto('https://conduit.bondaracademy.com');
-    await page.getByText('Sign in').click();
-    await page.getByRole('textbox', { name: 'Email' }).fill('test.userA@test.com');
-    await page.getByRole('textbox', { name: 'Password' }).fill('test1234');
-    await page.getByRole('button', { name: 'Sign in'}).click();
+    // await page.getByText('Sign in').click();
+    // await page.getByRole('textbox', { name: 'Email' }).fill('test.userA@test.com');
+    // await page.getByRole('textbox', { name: 'Password' }).fill('test1234');
+    // await page.getByRole('button', { name: 'Sign in'}).click();
 
     await page.getByText('New Article').click();
     await page.getByRole('textbox', { name: 'Article Title' }).fill('Playwright is awsome');

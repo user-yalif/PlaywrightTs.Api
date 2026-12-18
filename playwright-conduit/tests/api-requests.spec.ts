@@ -33,10 +33,10 @@ test('Delete Article', async ({ page, request }) => {
     expect(newArticleResponse.status()).toEqual(201);
 
     await page.goto('https://conduit.bondaracademy.com/');
-    await page.getByText('Sign in').click();
-    await page.getByRole('textbox', { name: 'Email' }).fill('test.userA@test.com');
-    await page.getByRole('textbox', { name: 'Password' }).fill('test1234');
-    await page.getByRole('button', { name: 'Sign in' }).click();
+    // await page.getByText('Sign in').click();
+    // await page.getByRole('textbox', { name: 'Email' }).fill('test.userA@test.com');
+    // await page.getByRole('textbox', { name: 'Password' }).fill('test1234');
+    // await page.getByRole('button', { name: 'Sign in' }).click();
 
     await (expect(page.locator('.preview-link h1').first()).toContainText('Test Article 3'));
     await page.getByText('Test Article 3').first().click();
