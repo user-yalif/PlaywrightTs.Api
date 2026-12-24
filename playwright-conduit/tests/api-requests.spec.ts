@@ -24,7 +24,7 @@ test('Delete Article', async ({ page, request }) => {
             "article": {
                 "title": "Test Article 3",
                 "description": "Test Article 3 Description",
-                "body": "Test Article 3 Body\naafadsfasd sdafdfasdfdsf dfadfads\nafdasdfasdf \nafdsadfadsfadsfasdf",
+                "body": "Test Article 3 Body\naafadsfasd  sdafdfasdfdsf dfadfads\nafdasdfasdf \nafdsadfadsfadsfasdf",
                 "tagList": []
             }
         }

@@ -3,7 +3,11 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "delete-article-chromium": "npx playwright test tests/api-requests.spec.ts --project=chromium",
+    "delete-article-firefox": "npx playwright test tests/api-requests.spec.ts --project=firefox",
+    "pm-tests-all": "npm run delete-article-chromium && npm run delete-article-firefox"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
